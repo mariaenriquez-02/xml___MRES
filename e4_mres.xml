@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Lista de empleados de la empresa -->
+<empleados>
+
+  <!-- Primer empleado -->
+  <empleado>
+    <nombre>Maria</nombre> <!-- Nombre del empleado -->
+    <apellido>Enriquez</apellido><!-- Apellido del empleado -->
+    <edad>18</edad><!-- Edad del empleado -->
+    <departamento>Ventas</departamento><!-- Departamento donde trabaja -->
+    <cargo>Ejecutivo de ventas</cargo><!-- Puesto que ocupa -->
+  </empleado>
+
+  <!-- Segundo empleado -->
+  <empleado>
+    <nombre>Mario</nombre>
+    <apellido>Diaz</apellido>
+    <edad>19</edad>
+    <departamento>Finanzas</departamento>
+    <cargo>Analista financiero</cargo>
+  </empleado>
+
+  <!-- Tercer empleado -->
+  <empleado>
+    <nombre>Monica</nombre>
+    <apellido>Garcia</apellido>
+    <edad>18</edad>
+    <departamento>Marketing</departamento>
+    <cargo>Especialista en redes sociales</cargo>
+  </empleado>
+
+</empleados>

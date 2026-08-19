@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- Declaracion XML: version y codificacion -->
+<!-- Catalogo de productos de la tienda -->
+<catalogo>
+
+  <!-- Producto 1 -->
+  <producto>
+    <nombre>Smartphone XYZ</nombre>              <!-- Nombre del producto -->
+    <descripcion>Un smartphone avanzado con excelentes caracteristicas</descripcion>  <!-- Descripcion breve -->
+    <precio>499.99</precio>                      <!-- Precio en dolares -->
+    <caracteristicas>                             <!-- Lista de caracteristicas tecnicas -->
+      <caracteristica nombre="Pantalla">5.5 pulgadas</caracteristica>
+      <caracteristica nombre="Procesador">Snapdragon 855</caracteristica>
+      <caracteristica nombre="Memoria RAM">6 GB</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <!-- Producto 2 -->
+  <producto>
+    <nombre>Tablet ABC</nombre>
+    <descripcion>Una tableta versatil para el trabajo y entretenimiento</descripcion>
+    <precio>299.99</precio>
+    <caracteristicas>
+      <caracteristica nombre="Pantalla">10.1 pulgadas</caracteristica>
+      <caracteristica nombre="Procesador">Intel Core i5</caracteristica>
+      <caracteristica nombre="Memoria Interna">128 GB</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <!-- Producto 3 -->
+  <producto>
+    <nombre>Laptop UltraBook 14</nombre>
+    <descripcion>Una laptop delgada y ligera para trabajo y estudio</descripcion>
+    <precio>899.99</precio>
+    <caracteristicas>
+      <caracteristica nombre="Pantalla">14 pulgadas</caracteristica>
+      <caracteristica nombre="Procesador">Intel Core i5</caracteristica>
+      <caracteristica nombre="Memoria RAM">8 GB</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <!-- Producto 4 -->
+  <producto>
+    <nombre>Tablet ProView 10</nombre>
+    <descripcion>Tablet versatil ideal para entretenimiento y productividad</descripcion>
+    <precio>329.99</precio>
+    <caracteristicas>
+      <caracteristica nombre="Pantalla">10.1 pulgadas</caracteristica>
+      <caracteristica nombre="Procesador">MediaTek Helio G80</caracteristica>
+      <caracteristica nombre="Memoria RAM">4 GB</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <!-- Producto 5 -->
+  <producto>
+    <nombre>Smartwatch FitPro</nombre>
+    <descripcion>Reloj inteligente con monitoreo de salud y actividad fisica</descripcion>
+    <precio>129.99</precio>
+    <caracteristicas>
+      <caracteristica nombre="Pantalla">1.4 pulgadas</caracteristica>
+      <caracteristica nombre="Procesador">ARM Cortex-M4</caracteristica>
+      <caracteristica nombre="Memoria RAM">1 GB</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <!-- Producto 6 -->
+  <producto>
+    <nombre>Audifonos SoundMax Pro</nombre>
+    <descripcion>Audifonos inalambricos con cancelacion de ruido activa</descripcion>
+    <precio>149.99</precio>
+    <caracteristicas>
+      <caracteristica nombre="Autonomia">30 horas</caracteristica>
+      <caracteristica nombre="Conectividad">Bluetooth 5.2</caracteristica>
+      <caracteristica nombre="Memoria RAM">N/A</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <!-- Producto 7 -->
+  <producto>
+    <nombre>Camara DigitalShot X200</nombre>
+    <descripcion>Camara digital compacta con excelente calidad de imagen</descripcion>
+    <precio>259.99</precio>
+    <caracteristicas>
+      <caracteristica nombre="Resolucion">20 megapixeles</caracteristica>
+      <caracteristica nombre="Procesador">DIGIC 8</caracteristica>
+      <caracteristica nombre="Memoria RAM">2 GB</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <!-- Producto 8 -->
+  <producto>
+    <nombre>Consola GameStation 5</nombre>
+    <descripcion>Consola de videojuegos de nueva generacion</descripcion>
+    <precio>499.00</precio>
+    <caracteristicas>
+      <caracteristica nombre="Almacenamiento">1 TB SSD</caracteristica>
+      <caracteristica nombre="Procesador">AMD Zen 2</caracteristica>
+      <caracteristica nombre="Memoria RAM">16 GB</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <!-- Producto 9 -->
+  <producto>
+    <nombre>Impresora PrintFast 300</nombre>
+    <descripcion>Impresora multifuncional para hogar y oficina</descripcion>
+    <precio>89.99</precio>
+    <caracteristicas>
+      <caracteristica nombre="Velocidad">20 paginas por minuto</caracteristica>
+      <caracteristica nombre="Conectividad">WiFi</caracteristica>
+      <caracteristica nombre="Memoria RAM">512 MB</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <!-- Producto 10 -->
+  <producto>
+    <nombre>Router NetSpeed AC1200</nombre>
+    <descripcion>Router de alta velocidad para redes domesticas</descripcion>
+    <precio>45.99</precio>
+    <caracteristicas>
+      <caracteristica nombre="Velocidad">1200 Mbps</caracteristica>
+      <caracteristica nombre="Procesador">Dual-Core</caracteristica>
+      <caracteristica nombre="Memoria RAM">128 MB</caracteristica>
+    </caracteristicas>
+  </producto>
+
+</catalogo>

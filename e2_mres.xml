@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- Declaracion XML: version y codificacion -->
+<!-- Lista de libros -->
+<libros>
+
+  <!-- Cada libro es un elemento con sus datos -->
+  <libro titulo="Cien años de soledad" autor="Gabriel Garcia Marquez" año="1967"/>
+  <libro titulo="1984" autor="George Orwell" año="1946"/>
+  <libro titulo="El gran Gatsby" autor="F. Scott Fitzgerald" año="1925"/>
+  <libro titulo="Fangirl" autor="Rainbow Rowell" año="2013"/>
+  <libro titulo="Esa sencilla palabra" autor="Cath Crowley" año="2018"/>
+  <libro titulo="Los juegos del hambre" autor="Suzanne Collins" año="2008"/>
+  <libro titulo="El juego de Ender" autor="Orson Scott Card" año="1985"/>
+  <libro titulo="La historia interminable" autor="Michael Ende" año="1960"/>
+  <libro titulo="Harry Potter y la piedra filosofal" autor="J.K. Rowling" año="1997"/>
+  <libro titulo="Momo" autor="Michael Ende" año="1973"/>
+  <!--       nombre del libro,   autor, año de publicacion -->
+
+</libros>
